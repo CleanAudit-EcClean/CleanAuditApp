@@ -1,0 +1,39 @@
+package.json
+README.md
+src/app/layout.js
+src/app/page.js
+src/app/globals.css
+public/
+
+{
+  "name": "cleanaudit-real",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@next/swc-linux-x64-gnu": "14.2.16",
+    "next": "14.2.16",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {}
+}
+
+# CleanAudit Phase 1
+
+This is a clean Next.js deployment package for Vercel.
+
+Demo login:
+- Email: admin@cleanaudit.co.za
+- Password: password123
+
+## Deploy
+1. Upload all files in this folder to a GitHub repository root.
+2. Import the repository in Vercel.
+3. Framework preset: Next.js.
+4. Build command: npm run build.
+5. Output directory: leave blank.
